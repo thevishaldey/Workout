@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Min Home Workout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>30 Min Home Workout 💪</h1>
+<button onclick="toggleDarkMode()" class="dark-btn">🌙 Dark Mode</button>
+
+<!-- Music Button -->
+<div class="top-controls">
+    <button class="music-btn" onclick="openSpotify()">🎵 Workout Music</button>
+</div>
+
+<!-- Progress Bar -->
+<div class="progress-wrapper">
+    <div id="progress-bar"></div>
+</div>
+<p id="progress-text">0% Completed</p>
+
+<!-- Volume Control -->
+<div class="volume-control">
+    🔊 Alert Volume
+    <input type="range" min="0" max="1" step="0.1" value="0.5"
+           onchange="setVolume(this.value)">
+</div>
+
+<div class="workout-container">
+
+    <!-- Exercise 1 -->
+    <div class="exercise">
+        <h2>Push-Ups (Chest) – 3 min</h2>
+        <p>Hands shoulder-width apart, chest down, push up.</p>
+        <div class="timer" id="timer1">03:00</div>
+        <button onclick="startTimer(1)">Start</button>
+        <button onclick="pauseResume(1)">Pause</button>
+        <button onclick="stopTimer(1)">Stop</button>
+    </div>
+
+    <!-- Exercise 2 -->
+    <div class="exercise">
+        <h2>Tricep Dips (Arms) – 3 min</h2>
+        <p>Use a chair, lower body, then push up.</p>
+        <div class="timer" id="timer2">03:00</div>
+        <button onclick="startTimer(2)">Start</button>
+        <button onclick="pauseResume(2)">Pause</button>
+        <button onclick="stopTimer(2)">Stop</button>
+    </div>
+
+    <!-- Exercise 3 -->
+    <div class="exercise">
+        <h2>Bicep Curls (Arms) – 3 min</h2>
+        <p>Curl bottles or dumbbells slowly.</p>
+        <div class="timer" id="timer3">03:00</div>
+        <button onclick="startTimer(3)">Start</button>
+        <button onclick="pauseResume(3)">Pause</button>
+        <button onclick="stopTimer(3)">Stop</button>
+    </div>
+
+    <!-- Exercise 4 -->
+    <div class="exercise">
+        <h2>Plank (Abs) – 3 min</h2>
+        <p>Keep body straight, hold position.</p>
+        <div class="timer" id="timer4">03:00</div>
+        <button onclick="startTimer(4)">Start</button>
+        <button onclick="pauseResume(4)">Pause</button>
+        <button onclick="stopTimer(4)">Stop</button>
+    </div>
+
+    <!-- Exercise 5 -->
+    <div class="exercise">
+        <h2>Crunches (Abs) – 3 min</h2>
+        <p>Lift upper body using abs.</p>
+        <div class="timer" id="timer5">03:00</div>
+        <button onclick="startTimer(5)">Start</button>
+        <button onclick="pauseResume(5)">Pause</button>
+        <button onclick="stopTimer(5)">Stop</button>
+    </div>
+
+    <!-- Exercise 6 -->
+    <div class="exercise">
+        <h2>Burpees (Full Body) – 3 min</h2>
+        <p>Drop into push-up, then jump explosively.</p>
+        <div class="timer" id="timer6">03:00</div>
+        <button onclick="startTimer(6)">Start</button>
+        <button onclick="pauseResume(6)">Pause</button>
+        <button onclick="stopTimer(6)">Stop</button>
+    </div>
+
+    <!-- Exercise 7 -->
+    <div class="exercise">
+        <h2>Mountain Climbers (Abs) – 3 min</h2>
+        <p>Alternate knees to chest quickly.</p>
+        <div class="timer" id="timer7">03:00</div>
+        <button onclick="startTimer(7)">Start</button>
+        <button onclick="pauseResume(7)">Pause</button>
+        <button onclick="stopTimer(7)">Stop</button>
+    </div>
+
+    <!-- Exercise 8 -->
+    <div class="exercise">
+        <h2>Arm Circles (Arms) – 3 min</h2>
+        <p>Rotate arms forward and backward.</p>
+        <div class="timer" id="timer8">03:00</div>
+        <button onclick="startTimer(8)">Start</button>
+        <button onclick="pauseResume(8)">Pause</button>
+        <button onclick="stopTimer(8)">Stop</button>
+    </div>
+
+    <!-- Exercise 9 -->
+    <div class="exercise">
+        <h2>Chest Flys (Chest) – 3 min</h2>
+        <p>Open arms wide, bring together above chest.</p>
+        <div class="timer" id="timer9">03:00</div>
+        <button onclick="startTimer(9)">Start</button>
+        <button onclick="pauseResume(9)">Pause</button>
+        <button onclick="stopTimer(9)">Stop</button>
+    </div>
+
+    <!-- Exercise 10 -->
+    <div class="exercise">
+        <h2>Russian Twists (Abs) – 3 min</h2>
+        <p>Twist torso side to side holding weight.</p>
+        <div class="timer" id="timer10">03:00</div>
+        <button onclick="startTimer(10)">Start</button>
+        <button onclick="pauseResume(10)">Pause</button>
+        <button onclick="stopTimer(10)">Stop</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

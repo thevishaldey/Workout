@@ -1,0 +1,104 @@
+:root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1d3557;
+    --btn: #457b9d;
+}
+
+body.dark {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #e5e7eb;
+    --btn: #38bdf8;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #1d3557;
+}
+
+.top-controls {
+    margin-bottom: 15px;
+}
+
+.music-btn {
+    background: #1db954;
+}
+
+.music-btn:hover {
+    background: #14833b;
+}
+
+/* Progress bar */
+.progress-wrapper {
+    max-width: 600px;
+    height: 18px;
+    background: #ddd;
+    border-radius: 10px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #2a9d8f;
+    transition: width 0.3s;
+}
+
+#progress-text {
+    font-weight: bold;
+}
+
+.volume-control {
+    margin: 15px 0;
+}
+
+.workout-container {
+    max-width: 600px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.exercise {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.exercise:last-child {
+    border-bottom: none;
+}
+
+.timer {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #1d3557;
+}
+
+button {
+    padding: 8px 14px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #457b9d;
+    color: #fff;
+}
+
+button:hover {
+    background: #1d3557;
+}
+
+.dark-btn {
+    margin-bottom: 15px;
+}
